@@ -1,0 +1,13 @@
+# Ignore python cache files
+__pycache__/
+*.pyc
+
+.vscode/
+
+# Ignore compiled models
+models/
+*.joblib
+
+# Ignore OS-specific system files
+.DS_Store
+Thumbs.db
